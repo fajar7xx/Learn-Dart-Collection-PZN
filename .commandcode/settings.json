@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Shell(dart --version && echo \"---ANALYZE---\" && dart analyze bin/linked_list.dart 2>&1; echo \"---RUN---\" && dart run bin/linked_list.dart 2>&1)"
+    ],
+    "deny": [],
+    "defaultMode": "default"
+  }
+}
